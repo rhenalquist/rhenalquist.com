@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://rhenalquist.com/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Essay</title>
+				<link>https://rhenalquist.com/tags/essay/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://rhenalquist.com/tags/essay/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Voice</title>
+				<link>https://rhenalquist.com/tags/voice/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://rhenalquist.com/tags/voice/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Fragment</title>
 				<link>https://rhenalquist.com/tags/fragment/</link>
@@ -25,20 +39,6 @@
 				<link>https://rhenalquist.com/tags/music/</link>
 				<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://rhenalquist.com/tags/music/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Voice</title>
-				<link>https://rhenalquist.com/tags/voice/</link>
-				<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://rhenalquist.com/tags/voice/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Essay</title>
-				<link>https://rhenalquist.com/tags/essay/</link>
-				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://rhenalquist.com/tags/essay/</guid>
 				<description></description>
 			</item>
 			<item>
