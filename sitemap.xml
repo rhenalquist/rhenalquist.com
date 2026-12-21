@@ -2,19 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://rhenalquist.com/garden/a-space-and-the-letter-k/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://rhenalquist.com/tags/essay/</loc>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://rhenalquist.com/tags/language/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://rhenalquist.com/</loc>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://rhenalquist.com/tags/</loc>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://rhenalquist.com/garden/the-evening-turns-first/</loc>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://rhenalquist.com/garden/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://rhenalquist.com/garden/the-evening-turns-first/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://rhenalquist.com/tags/voice/</loc>
